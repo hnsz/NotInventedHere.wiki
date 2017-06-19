@@ -1,0 +1,11 @@
+* Subscribe
+* Unsubscribe
+* ResourceRequest
+* AccessRequest
+* EditAccount
+* Login
+* Logout
+* EditMemberAccount
+* EditProfile
+* EditCredentials
+* EditAccessControl
